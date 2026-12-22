@@ -214,3 +214,9 @@ public class LeadVelocityLogger {
 ## **Conclusion**
 
 This project enhances lead management within Salesforce by automating assignment processes, tracking lead velocity, and providing actionable insights. With its customizable design and robust implementation, it serves as a scalable solution for optimizing sales operations.
+
+## Support this project
+
+If this demo helped you, you can support my work with an optional tip.
+
+[☕ Buy me a coffee](https://buymeacoffee.com/ozanaltin)
